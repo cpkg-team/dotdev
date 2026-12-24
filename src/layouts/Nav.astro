@@ -5,7 +5,7 @@
     <div class="nav-content">
         <div class="logo">
             <a style="color: var(--text); text-decoration: none" href="/">
-                cpkg
+                cpkg-team
             </a>
         </div>
 
@@ -14,15 +14,6 @@
                 <li>
                     <a href="/about" class="nav-item">
                         About
-                    </a>
-                </li>
-                <li>
-                    <a
-                        target="_blank"
-                        href="https://docs.cpkg.dev"
-                        class="nav-item"
-                    >
-                        Docs
                     </a>
                 </li>
             </ul>
@@ -69,17 +60,6 @@
                 menuBtn.setAttribute("aria-expanded", "false");
             });
         });
-
-        // Theme Toggle Functionality
-        if (themeBtn) {
-            themeBtn.onclick = () => {
-                const currentTheme =
-                    document.documentElement.getAttribute("data-theme");
-                const nextTheme = currentTheme === "light" ? "dark" : "light";
-                document.documentElement.setAttribute("data-theme", nextTheme);
-                localStorage.setItem("theme", nextTheme);
-            };
-        }
     }
 
     // Run on initial page load
